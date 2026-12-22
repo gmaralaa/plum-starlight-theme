@@ -1,0 +1,21 @@
+{
+  "name": "plum-starlight",
+  "displayName": "plum-starlight",
+  "description": "A soft, warm dark theme with a plum background and gentle starlight-pink text, made for comfortable coding.",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.150.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "plum-starlight",
+        "uiTheme": "vs-dark",
+        "path": "./themes/plum-starlight-color-theme.json"
+      }
+    ]
+  }
+}
